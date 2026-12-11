@@ -1106,68 +1106,501 @@ table.data-table tr:nth-child(even) td {
 }
 
 /* ==========================================================================
-   SMART TV 10-FOOT LIVING ROOM & CLASSROOM MODE (Android TV / Google TV / Tizen / webOS)
+   SMART TV CINEMA & CLASSROOM EDITION v3.0
+   (Android TV / Google TV / Mi TV / Fire TV / Smart Boards / Samsung & LG TV)
    ========================================================================== */
+
+/* 4 Engineered Smart TV Screen Display Themes */
+html.tv-theme-cinema {
+  --bg: #08101c;
+  --surface: #111d2f;
+  --surface-alt: #182840;
+  --border: #283f60;
+  --text: #f3f7fc;
+  --text-muted: #a6bbd4;
+  --primary: #66b2ff;
+  --primary-light: #93caff;
+  --primary-soft: #17304d;
+  --accent: #fbbf24;
+  --accent-soft: #3a2a0b;
+  --success: #34d399;
+  --success-soft: #0c3629;
+  --danger: #f87171;
+  --danger-soft: #3f171c;
+  --purple: #c4b5fd;
+  --purple-soft: #2b1d4c;
+  --teal: #2dd4bf;
+  --teal-soft: #0f3636;
+  --shadow: 0 8px 26px rgba(0, 0, 0, 0.48);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.62);
+}
+
+html.tv-theme-day {
+  --bg: #f6f4ef;
+  --surface: #ffffff;
+  --surface-alt: #f0ece3;
+  --border: #ddd5c7;
+  --text: #141d28;
+  --text-muted: #4b5563;
+  --primary: #163a5f;
+  --primary-light: #25588c;
+  --primary-soft: #e6eff8;
+  --accent: #d97706;
+  --accent-soft: #fef3c7;
+}
+
+html.tv-theme-eyecare {
+  --bg: #efe5cf;
+  --surface: #faf4e6;
+  --surface-alt: #f1e7d2;
+  --border: #d9c8a6;
+  --text: #2e2214;
+  --text-muted: #645138;
+  --primary: #5c3a16;
+  --primary-light: #7c4f21;
+  --primary-soft: #efe1c4;
+  --accent: #b45309;
+  --accent-soft: #f9e6be;
+  --success: #166534;
+  --success-soft: #dcfce7;
+  --danger: #b91c1c;
+  --danger-soft: #fee2e2;
+  --purple: #6b21a8;
+  --purple-soft: #f3e8ff;
+}
+
+html.tv-theme-classroom {
+  --bg: #000000;
+  --surface: #0c121a;
+  --surface-alt: #16202e;
+  --border: #475569;
+  --text: #ffffff;
+  --text-muted: #e2e8f0;
+  --primary: #fde047;
+  --primary-light: #fef08a;
+  --primary-soft: #262208;
+  --accent: #38bdf8;
+  --accent-soft: #0c2b40;
+  --success: #4ade80;
+  --success-soft: #08331a;
+  --danger: #fb7185;
+  --danger-soft: #3d0f18;
+  --purple: #e879f9;
+  --purple-soft: #33103b;
+}
+
 html.tv-mode {
-  font-size: 112%;
+  font-size: 115%;
+  background: var(--bg);
 }
 body.tv-mode {
-  padding-bottom: 62px !important;
+  background: var(--bg);
+  color: var(--text);
+  padding-top: 74px !important;
+  padding-bottom: 64px !important;
+  overflow-x: hidden;
+}
+body.tv-mode .mobile-header,
+body.tv-mode .ios-install-bar {
+  display: none !important;
 }
 body.tv-mode .app-shell {
-  padding: 14px 20px 24px;
+  padding: 12px 26px 26px;
+  gap: 18px;
 }
 body.tv-mode .sidebar {
-  width: 335px;
-  border-radius: 16px;
-  height: calc(100vh - 82px);
-  top: 14px;
+  width: 330px;
+  border-radius: 18px;
+  height: calc(100vh - 152px);
+  top: 84px;
+  border: 2px solid var(--border);
+  transition: width 0.22s ease, opacity 0.22s ease, margin 0.22s ease;
+}
+body.tv-mode.tv-sidebar-collapsed .sidebar,
+body.tv-mode.tv-cinema-focus .sidebar {
+  display: none !important;
 }
 body.tv-mode .main-content {
-  max-width: 1440px;
-  padding: 12px 26px 80px;
+  max-width: 1520px;
+  padding: 8px 18px 80px;
+}
+body.tv-mode.tv-cinema-focus .main-content {
+  max-width: 1760px;
+  padding: 6px 24px 80px;
+}
+body.tv-mode.tv-cinema-focus .hero-banner {
+  padding: 14px 22px;
+  margin-bottom: 14px;
+}
+body.tv-mode.tv-cinema-focus .hero-banner p {
+  display: none;
+}
+
+/* Luminous Animated Golden TV Focus Ring */
+@keyframes tvFocusGlow {
+  0%, 100% { box-shadow: 0 0 0 4px #f59e0b, 0 0 0 10px rgba(245, 158, 11, 0.36), 0 12px 28px rgba(0, 0, 0, 0.42); }
+  50% { box-shadow: 0 0 0 4px #fde047, 0 0 0 14px rgba(253, 224, 71, 0.24), 0 14px 32px rgba(0, 0, 0, 0.48); }
 }
 body.tv-mode .nav-item,
 body.tv-mode .tab-btn,
 body.tv-mode .topic-btn,
 body.tv-mode .mcq-opt,
-body.tv-mode .sound-word-chip {
-  transition: transform 0.14s ease, box-shadow 0.14s ease, outline 0.14s ease;
+body.tv-mode .sound-word-chip,
+body.tv-mode .visual-tile,
+body.tv-mode .ep-art-card,
+body.tv-mode .tv-dock-btn,
+body.tv-mode .card[data-jump] {
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.14s ease;
 }
 body.tv-mode .tv-focus {
-  outline: 4px solid #f59e0b !important;
-  outline-offset: 2px;
-  box-shadow: 0 0 0 8px rgba(245, 158, 11, 0.32), 0 10px 24px rgba(15, 23, 42, 0.28) !important;
-  transform: scale(1.02);
+  outline: none !important;
+  animation: tvFocusGlow 1.5s ease-in-out infinite;
+  transform: scale(1.03);
   position: relative;
-  z-index: 15;
+  z-index: 25 !important;
 }
+body.tv-mode .tv-dock-btn.tv-focus {
+  background: #f59e0b !important;
+  color: #0b1422 !important;
+  border-color: #fef08a !important;
+  transform: scale(1.08);
+}
+
+/* Spotlight Reading Focus Mode (Dims Unfocused Cards) */
+body.tv-mode.tv-spotlight #mainContent .card,
+body.tv-mode.tv-spotlight #mainContent .infographic-poster,
+body.tv-mode.tv-spotlight #mainContent .mcq-card {
+  opacity: 0.42;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+body.tv-mode.tv-spotlight #mainContent .card:has(.tv-focus),
+body.tv-mode.tv-spotlight #mainContent .card.tv-focus,
+body.tv-mode.tv-spotlight #mainContent .infographic-poster:has(.tv-focus),
+body.tv-mode.tv-spotlight #mainContent .mcq-card:has(.tv-focus),
+body.tv-mode.tv-spotlight #mainContent .card:hover {
+  opacity: 1 !important;
+}
+
+/* Fixed Smart TV Top Command Dock */
+.tv-top-dock {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 68px;
+  z-index: 1700;
+  background: linear-gradient(90deg, #0b192c 0%, #163a5f 55%, #0f2942 100%);
+  border-bottom: 2.5px solid #f59e0b;
+  box-shadow: 0 6px 26px rgba(0, 0, 0, 0.45);
+  padding: 0 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.tv-dock-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-weight: 900;
+  font-size: 0.96rem;
+  white-space: nowrap;
+}
+.tv-dock-badge {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #0b1422;
+  padding: 3px 10px;
+  border-radius: 9px;
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+.tv-dock-controls {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding: 4px 2px;
+}
+.tv-dock-btn {
+  background: rgba(255, 255, 255, 0.12);
+  color: #f8fafc;
+  border: 1.5px solid rgba(255, 255, 255, 0.24);
+  border-radius: 11px;
+  padding: 7px 12px;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.tv-dock-btn:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+.tv-dock-btn.active-on {
+  background: rgba(245, 158, 11, 0.28);
+  border-color: #fbbf24;
+  color: #fef08a;
+}
+.tv-dock-btn.guide-pill {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  border-color: #93c5fd;
+  color: #fff;
+}
+.tv-zoom-readout {
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(253, 230, 138, 0.45);
+  color: #fde68a;
+  border-radius: 9px;
+  padding: 6px 9px;
+  font-size: 0.78rem;
+  font-weight: 900;
+  min-width: 52px;
+  text-align: center;
+}
+
+/* Smart TV Slideshow Flip Bar (Grammar Posters & Episodes) */
+.tv-slide-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--surface-alt);
+  border: 2px solid var(--accent);
+  border-radius: 14px;
+  padding: 10px 16px;
+  margin-bottom: 14px;
+}
+.tv-slide-btn {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 9px 18px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+html.tv-theme-classroom .tv-slide-btn { color: #000; }
+
+/* Brightness Dimmer Overlay */
+.tv-dimmer {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 2500;
+  transition: opacity 0.22s ease;
+}
+
+/* Bottom Color-Coded Smart TV Remote Legend Bar */
 .tv-hint-bar {
   position: fixed;
   bottom: 0;
   left: 0;
   right: 0;
-  z-index: 1600;
-  background: rgba(15, 41, 66, 0.96);
+  z-index: 1650;
+  background: rgba(10, 22, 38, 0.96);
   border-top: 2px solid #f59e0b;
   color: #f8fafc;
-  padding: 9px 24px;
+  padding: 9px 22px;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 12px;
-  font-size: 0.84rem;
-  box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.35);
+  gap: 10px;
+  font-size: 0.8rem;
+  box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.45);
 }
 .tv-key-chip {
-  background: rgba(255, 255, 255, 0.14);
-  border: 1px solid rgba(253, 230, 138, 0.45);
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(253, 230, 138, 0.42);
   color: #fde68a;
   padding: 3px 10px;
   border-radius: 99px;
   font-weight: 800;
+  font-size: 0.76rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.tv-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.tv-dot.red { background: #ef4444; }
+.tv-dot.green { background: #22c55e; }
+.tv-dot.yellow { background: #eab308; }
+.tv-dot.blue { background: #3b82f6; }
+
+/* Visual Interactive TV Remote Control Guide & First-Launch Welcome Modal */
+.tv-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2200;
+  background: rgba(5, 11, 20, 0.88);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.tv-modal-card {
+  background: #0f1c2e;
+  color: #f8fafc;
+  border: 2.5px solid #f59e0b;
+  border-radius: 22px;
+  max-width: 1060px;
+  width: 96%;
+  max-height: 88vh;
+  overflow-y: auto;
+  padding: 24px 28px;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65);
+}
+.tv-modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+}
+.tv-modal-head h3 {
+  font-size: 1.32rem;
+  color: #fde68a;
+  font-weight: 900;
+}
+.tv-guide-grid {
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  gap: 24px;
+  align-items: center;
+}
+.tv-remote-body {
+  background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+  border: 3px solid #475569;
+  border-radius: 36px;
+  padding: 20px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  box-shadow: inset 0 2px 10px rgba(255, 255, 255, 0.12), 0 14px 32px rgba(0, 0, 0, 0.55);
+}
+.remote-dpad {
+  width: 146px;
+  height: 146px;
+  border-radius: 50%;
+  background: #334155;
+  border: 3px solid #f59e0b;
+  position: relative;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 18px rgba(245, 158, 11, 0.35);
+}
+.remote-ok {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #f59e0b;
+  color: #0b1422;
+  font-weight: 900;
+  font-size: 1rem;
+  display: grid;
+  place-items: center;
+}
+.remote-arr {
+  position: absolute;
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: #fff;
+}
+.remote-arr.u { top: 8px; }
+.remote-arr.d { bottom: 8px; }
+.remote-arr.l { left: 10px; }
+.remote-arr.r { right: 10px; }
+.remote-pill-row {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  justify-content: center;
+}
+.remote-btn-vis {
+  background: #334155;
+  border: 1.5px solid #64748b;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 10px;
   font-size: 0.78rem;
+  font-weight: 800;
+}
+.remote-colors {
+  display: flex;
+  gap: 12px;
+}
+.remote-color-btn {
+  width: 34px;
+  height: 14px;
+  border-radius: 99px;
+}
+.remote-nums {
+  display: grid;
+  grid-template-columns: repeat(3, 44px);
+  gap: 7px;
+  direction: ltr;
+}
+.remote-nums span {
+  background: #1e293b;
+  border: 1px solid #475569;
+  color: #fde68a;
+  border-radius: 8px;
+  padding: 5px 0;
+  text-align: center;
+  font-weight: 800;
+  font-size: 0.82rem;
+}
+.tv-legend-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+}
+.tv-legend-item {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-right: 4px solid #f59e0b;
+  border-radius: 12px;
+  padding: 10px 13px;
+}
+.tv-legend-item strong {
+  display: block;
+  color: #fde68a;
+  font-size: 0.9rem;
+  margin-bottom: 3px;
+}
+.tv-legend-item span {
+  font-size: 0.8rem;
+  color: #cbd5e1;
+  line-height: 1.45;
+}
+.tv-modal-cta {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #0b1422;
+  border: none;
+  border-radius: 12px;
+  padding: 11px 24px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 900;
+  cursor: pointer;
 }
 
 /* Responsive & iPhone/iPad Safe-Area (Dynamic Island, Notch, Home Indicator) */
