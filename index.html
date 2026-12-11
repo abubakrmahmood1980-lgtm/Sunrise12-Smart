@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>سەنڕایز ١٢ی زیرەک — دیاری مامۆستا عبدالقادر ابراهیم كاملا</title>
+  <!-- iPhone & iPad Fullscreen Standalone App Meta Tags -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  <meta name="apple-mobile-web-app-title" content="سەنڕایز ١٢ی زیرەک" />
+  <meta name="theme-color" content="#163a5f" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/ios/apple-touch-icon-180.png" />
+  <link rel="apple-touch-icon" sizes="167x167" href="assets/ios/apple-touch-icon-167.png" />
+  <link rel="apple-touch-icon" sizes="152x152" href="assets/ios/apple-touch-icon-152.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/ios/icon-192.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile Topbar -->
+    <header class="mobile-header no-print">
+      <button id="menuToggle" class="icon-btn" aria-label="کردنەوەی مینیو">☰</button>
+      <div class="brand-mini">
+        <span class="sun-badge">☀</span>
+        <span>سەنڕایز ١٢ی زیرەک</span>
+      </div>
+      <div class="mobile-actions">
+        <button id="themeToggleMobile" class="icon-btn" title="دۆخی شەوانە/ڕۆژانە">🌙</button>
+        <button id="printBtnMobile" class="icon-btn" title="چاپکردن وەک PDF">🖨</button>
+      </div>
+    </header>
+
+    <!-- Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar no-print">
+      <div class="sidebar-brand">
+        <div class="brand-logo">
+          <div class="sun-orb">12</div>
+          <div>
+            <h1>سەنڕایز ١٢ی زیرەک</h1>
+            <p class="brand-sub">دیاری مامۆستا عبدالقادر ابراهیم كاملا</p>
+          </div>
+        </div>
+        <div class="sidebar-author-chip">
+          <img src="assets/mamosta-abdulqadir.png" alt="مامۆستا عبدالقادر ابراهیم كاملا" class="sidebar-author-avatar" />
+          <div class="sidebar-author-info">
+            <strong>مامۆستا عبدالقادر ابراهیم كاملا</strong>
+            <a href="tel:07503199157" class="author-phone-link en">📞 07503199157</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="global-search-box">
+        <input id="globalSearch" type="search" placeholder="گەڕان لە هەموو بابەت، وشە، دەنگ یان چیرۆک..." autocomplete="off" />
+        <div id="searchResults" class="search-dropdown hidden"></div>
+      </div>
+
+      <nav class="nav-list" id="mainNav">
+        <button class="nav-item active" data-view="home">
+          <span class="nav-num">★</span>
+          <span class="nav-text">
+            <strong>داشبۆردی سەرەکی</strong>
+            <small>نەخشەی ١٠٠ی وزاری و پێشکەوتن</small>
+          </span>
+        </button>
+
+        <div class="nav-divider">٧ داهێنانەکە — یەک بە یەک</div>
+
+        <button class="nav-item" data-view="grammar">
+          <span class="nav-num">١</span>
+          <span class="nav-text">
+            <strong>ئینفۆگرافیکەکانی ڕێزمان</strong>
+            <small>٢١ پۆستەری بینراو + تیشکی ئێکس (٣٦–٤٤ نمرە)</small>
+          </span>
+        </button>
+
+        <button class="nav-item" data-view="units">
+          <span class="nav-num">٢</span>
+          <span class="nav-text">
+            <strong>یونتێک = جیهانێک + فلتەر</strong>
+            <small>SB + AB + تراکە ونبووەکان + وشەسازی</small>
+          </span>
+        </button>
+
+        <button class="nav-item" data-view="facts">
+          <span class="nav-num">٣</span>
+          <span class="nav-text">
+            <strong>بزوێنەری زانیارییە بینراوەکان</strong>
+            <small>بەراوردی شوێنەوار + ئازاد + ٢٠ کەسایەتی</small>
+          </span>
+        </button>
+
+        <button class="nav-item" data-view="treasure">
+          <span class="nav-num">٤</span>
+          <span class="nav-text">
+            <strong>ستۆریبۆردی دوورگەی گەنجینە</strong>
+            <small>ئەڵقەکانی ١–٧ + یاریی «درۆکە بدۆزەرەوە»</small>
+          </span>
+        </button>
+
+        <button class="nav-item" data-view="sounds">
+          <span class="nav-num">٥</span>
+          <span class="nav-text">
+            <strong>ڕاداری دەنگەکان (Phonics Lab)</strong>
+            <small>دەنگ بە کلیک + پیتە بێدەنگەکان (١٠ نمرە)</small>
+          </span>
+        </button>
+
+        <button class="nav-item" data-view="traps">
+          <span class="nav-num">٦</span>
+          <span class="nav-text">
+            <strong>تەڵەکانی ٢٠٢٦ + پاسجی دەرەکی</strong>
+            <small>٦ یاسای دژە-تەڵە + شیکاریی هەڵە</small>
+          </span>
+        </button>
+
+        <button class="nav-item" data-view="simulator">
+          <span class="nav-num">٧</span>
+          <span class="nav-text">
+            <strong>سیمولەیتەری وزاری + ڕادار</strong>
+            <small>٥٠ پرسیار (١٠٠ نمرە) + دەفتەری هەڵە</small>
+          </span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="readiness-widget">
+          <div class="readiness-top">
+            <span>ئامادەیی وزاری</span>
+            <strong id="sidebarScore">٠٪</strong>
+          </div>
+          <div class="progress-track">
+            <div id="sidebarBar" class="progress-fill" style="width: 0%"></div>
+          </div>
+          <div class="readiness-meta">
+            <span id="sidebarMistakes">٠ هەڵە بۆ دووبارەکردنەوە</span>
+          </div>
+        </div>
+        <div class="footer-btns">
+          <button id="themeToggle" class="btn-soft">🌙 دۆخی شەوانە</button>
+          <button id="printBtn" class="btn-soft">🖨 چاپی PDF</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main id="mainContent" class="main-content">
+      <!-- Dynamic view renders here -->
+    </main>
+  </div>
+
+  <!-- Fullscreen HD Image Lightbox -->
+  <div id="imgLightbox" class="img-lightbox hidden no-print" role="dialog" aria-modal="true" aria-label="بینینی وێنە بە گەورەیی">
+    <div class="lightbox-box">
+      <button id="lightboxClose" class="lightbox-close" aria-label="داخستن">✕ داخستن</button>
+      <img id="lightboxImg" class="lightbox-img" src="" alt="" />
+      <div id="lightboxCaption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden no-print"></div>
+
+  <!-- Modular Curriculum Data Packs (All 7 Innovations) -->
+  <script src="js/data-grammar.js"></script>
+  <script src="js/grammar-infographics.js"></script>
+  <script src="js/data-units.js"></script>
+  <script src="js/data-facts.js"></script>
+  <script src="js/data-treasure.js"></script>
+  <script src="js/data-sounds.js"></script>
+  <script src="js/data-traps-passages.js"></script>
+  <script src="js/data-exam.js"></script>
+  <!-- Interactive Platform Engine -->
+  <script src="js/app.js"></script>
+  <!-- Smart TV 10-Foot UI & D-Pad Remote Controller (activates automatically on Smart TVs) -->
+  <script src="js/tv-remote.js"></script>
+</body>
+</html>

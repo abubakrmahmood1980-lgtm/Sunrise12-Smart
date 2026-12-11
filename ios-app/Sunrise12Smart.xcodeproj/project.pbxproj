@@ -1,0 +1,254 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA1000010000000000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000010000000000000001 /* AppDelegate.swift */; };
+		AA1000020000000000000001 /* OfflineSchemeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000020000000000000001 /* OfflineSchemeHandler.swift */; };
+		AA1000030000000000000001 /* WebViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000030000000000000001 /* WebViewController.swift */; };
+		AA1000040000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB1000040000000000000001 /* Assets.xcassets */; };
+		AA1000050000000000000001 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BB1000050000000000000001 /* LaunchScreen.storyboard */; };
+		AA1000060000000000000001 /* www in Resources */ = {isa = PBXBuildFile; fileRef = BB1000060000000000000001 /* www */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BB1000000000000000000001 /* Sunrise12Smart.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sunrise12Smart.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB1000010000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		BB1000020000000000000001 /* OfflineSchemeHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineSchemeHandler.swift; sourceTree = "<group>"; };
+		BB1000030000000000000001 /* WebViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewController.swift; sourceTree = "<group>"; };
+		BB1000040000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB1000050000000000000001 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		BB1000060000000000000001 /* www */ = {isa = PBXFileReference; lastKnownFileType = folder; path = www; sourceTree = "<group>"; };
+		BB1000070000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CC1000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DD1000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				DD1000020000000000000001 /* Sunrise12Smart */,
+				DD1000030000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DD1000020000000000000001 /* Sunrise12Smart */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000010000000000000001 /* AppDelegate.swift */,
+				BB1000020000000000000001 /* OfflineSchemeHandler.swift */,
+				BB1000030000000000000001 /* WebViewController.swift */,
+				BB1000040000000000000001 /* Assets.xcassets */,
+				BB1000050000000000000001 /* LaunchScreen.storyboard */,
+				BB1000060000000000000001 /* www */,
+				BB1000070000000000000001 /* Info.plist */,
+			);
+			path = Sunrise12Smart;
+			sourceTree = "<group>";
+		};
+		DD1000030000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000000000000000000001 /* Sunrise12Smart.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EE1000010000000000000001 /* Sunrise12Smart */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF1000020000000000000001 /* Build configuration list for PBXNativeTarget "Sunrise12Smart" */;
+			buildPhases = (
+				CC1000020000000000000001 /* Sources */,
+				CC1000010000000000000001 /* Frameworks */,
+				CC1000030000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Sunrise12Smart;
+			productName = Sunrise12Smart;
+			productReference = BB1000000000000000000001 /* Sunrise12Smart.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EE1000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					EE1000010000000000000001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = FF1000010000000000000001 /* Build configuration list for PBXProject "Sunrise12Smart" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DD1000010000000000000001;
+			productRefGroup = DD1000030000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EE1000010000000000000001 /* Sunrise12Smart */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CC1000030000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1000040000000000000001 /* Assets.xcassets in Resources */,
+				AA1000050000000000000001 /* LaunchScreen.storyboard in Resources */,
+				AA1000060000000000000001 /* www in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CC1000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1000010000000000000001 /* AppDelegate.swift in Sources */,
+				AA1000020000000000000001 /* OfflineSchemeHandler.swift in Sources */,
+				AA1000030000000000000001 /* WebViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		FF2000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FF2000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FF2000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Sunrise12Smart/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = krd.kamla.sunrise12smart;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FF2000040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Sunrise12Smart/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = krd.kamla.sunrise12smart;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FF1000010000000000000001 /* Build configuration list for PBXProject "Sunrise12Smart" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF2000010000000000000001 /* Debug */,
+				FF2000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF1000020000000000000001 /* Build configuration list for PBXNativeTarget "Sunrise12Smart" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF2000030000000000000001 /* Debug */,
+				FF2000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EE1000000000000000000001 /* Project object */;
+}

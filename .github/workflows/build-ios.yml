@@ -1,0 +1,41 @@
+name: Build Sunrise 12 Smart Native iPhone & iPad IPA (macOS)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build-ipa:
+    runs-on: macos-15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Universal iPhone & iPad App (.app)
+        working-directory: ios-app
+        run: |
+          xcodebuild \
+            -project Sunrise12Smart.xcodeproj \
+            -scheme Sunrise12Smart \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: Package Universal IPA
+        working-directory: ios-app
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/Sunrise12Smart.app Payload/
+          zip -r -9 Sunrise12-Smart-iOS-iPadOS.ipa Payload
+          ls -lh Sunrise12-Smart-iOS-iPadOS.ipa
+
+      - name: Upload Sunrise12-Smart-iOS-iPadOS.ipa
+        uses: actions/upload-artifact@v4
+        with:
+          name: Sunrise12-Smart-iOS-iPadOS-IPA
+          path: ios-app/Sunrise12-Smart-iOS-iPadOS.ipa
